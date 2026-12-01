@@ -1,0 +1,12 @@
+In Python you can store values in variables and give them meaningful names.
+In Python you can build a formatted string with an f-string like f"{first} {last}".
+In Python you can write a function with def and hand its result back with return.
+In Python you can give a parameter a default value, so calling the function without arguments still works.
+In Python you can collect related items in a list and loop over them with for.
+In Python you can pair keys and values in a dictionary, and loop over dict.items() to unpack each pair.
+In Python you can build a whole list in one line with a comprehension like [f(x) for x in items].
+In Python you can model real things with classes, storing data in self.attribute and behavior in methods.
+In Python you can let one class inherit from another with super().__init__(), so common logic is written only once.
+In Python you can put one object inside another, like car.battery = Battery(), to keep each class focused on its own job.
+In Python you can turn user input into a program that runs forever with while True, and stop it with break.
+In Python you can read a file line by line and see exactly what you learned.
