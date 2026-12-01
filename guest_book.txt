@@ -1,0 +1,3 @@
+Alice visited.
+Bob visited.
+Charlie visited.
